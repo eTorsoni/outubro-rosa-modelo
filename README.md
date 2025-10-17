@@ -1,0 +1,1 @@
+# outubro-rosa-modelo
